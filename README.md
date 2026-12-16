@@ -44,6 +44,6 @@
 </table>
 
 <p align="center">
-  <sub><b>did you know?</b> &nbsp; <i><!-- CAT_FACT_START -->The largest litter of kittens ever recorded was 19, born to a Burmese-Siamese mix in 1970. Fifteen survived.<!-- CAT_FACT_END --></i></sub>
+  <sub><b>did you know?</b> &nbsp; <i><!-- CAT_FACT_START -->Most calico cats are female. The genes for their orange and black patches sit on the X chromosome, requiring two X's (XX) to display both colours. Male calicos are XXY — a chromosomal disorder.<!-- CAT_FACT_END --></i></sub>
 </p>
 

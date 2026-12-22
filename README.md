@@ -44,6 +44,6 @@
 </table>
 
 <p align="center">
-  <sub><b>did you know?</b> &nbsp; <i><!-- CAT_FACT_START -->A house cat can sprint at 30 mph — faster than Usain Bolt's top speed of 27.8 mph.<!-- CAT_FACT_END --></i></sub>
+  <sub><b>did you know?</b> &nbsp; <i><!-- CAT_FACT_START -->Cats spend about 70% of their lives asleep — roughly 13 to 16 hours per day. By age 9 they have slept through 6 of those years.<!-- CAT_FACT_END --></i></sub>
 </p>
 
